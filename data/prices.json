@@ -1,40 +1,40 @@
 {
-  "lastUpdated": "2026-12-07T09:51:57.328760+00:00",
+  "lastUpdated": "2026-12-08T11:52:49.505020+00:00",
   "quotes": [
     {
       "ticker": "VOO",
-      "price": 669.37,
+      "price": 662.89,
       "currency": "USD",
       "exchange": "PCX",
-      "asOf": "2026-12-04T21:00:00+00:00"
+      "asOf": "2026-12-07T21:00:00+00:00"
     },
     {
       "ticker": "QQQ",
-      "price": 654.41,
+      "price": 644.16,
       "currency": "USD",
       "exchange": "NGM",
-      "asOf": "2026-12-04T21:00:01+00:00"
+      "asOf": "2026-12-07T21:00:00+00:00"
     },
     {
       "ticker": "SMH",
-      "price": 440.79,
+      "price": 423.32,
       "currency": "USD",
       "exchange": "NGM",
-      "asOf": "2026-12-04T21:00:00+00:00"
+      "asOf": "2026-12-07T21:00:00+00:00"
     },
     {
       "ticker": "NVDA",
-      "price": 138.81,
+      "price": 130.87,
       "currency": "USD",
       "exchange": "NMS",
-      "asOf": "2026-12-04T21:00:01+00:00"
+      "asOf": "2026-12-07T21:00:00+00:00"
     },
     {
       "ticker": "TSM",
-      "price": 358.41,
+      "price": 340.8,
       "currency": "USD",
       "exchange": "NYQ",
-      "asOf": "2026-12-04T21:00:02+00:00"
+      "asOf": "2026-12-07T21:00:02+00:00"
     }
   ]
 }
