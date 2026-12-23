@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T07:34:37.043269+00:00",
+  "lastUpdated": "2026-12-23T07:17:02.990586+00:00",
   "articles": [
     {
       "ticker": "VWRA",
@@ -14,6 +14,13 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52bG5hR21EQ0lWZHFKb0E2UWVxS1VpVTNsWm5Ca0dOWUFXSHE5LWpLSGVQM2thQjN6ajc0TU5Ud3kyTjZ4MnZfdGVfU083S2JVaG02V2NXVXVITm1IZ1E?oc=5",
       "published": "Tue, 24 Mar 2026 02:29:29 GMT",
       "source": "Yahoo Finance Singapore"
+    },
+    {
+      "ticker": "VWRA",
+      "title": "VANGUARD FUNDS PLC (VWRA) ETP Price and Quote - London Stock Exchange",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11ekt4SHZTTDdrUXYwR1NNRlBZeXJJQmE1Vm5yNUZHbnprYUt0cWhwbmVUTjRIR3oxSnYyX1k1MHRiMlNFeTdaLWppS3duQ0NYN1RYLUg3U09iWEFXZHJfOWQ4aW1weDUxWE1RZ1JuNGR1ejVweTRpYk1YSnlLUQ?oc=5",
+      "published": "Fri, 23 Oct 2026 08:48:20 GMT",
+      "source": "London Stock Exchange"
     },
     {
       "ticker": "VWRA",
@@ -51,11 +58,32 @@
       "source": "DollarsAndSense.sg"
     },
     {
-      "ticker": "VWRA",
-      "title": "XWR vs VWRA: How the new UCITS ETF coming to SGX compares - Beansprout",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14QzdSLTdxQTJ2aGNDYWNYbEVyVExseFR1U3RUSFBOTmw2RkJIaVF3YnBIMExULXZlUGlyWW1ONU10MVY0U0VJTl9ZT0ltV3VNMHBaTA?oc=5",
-      "published": "Sat, 26 Sep 2026 07:00:00 GMT",
-      "source": "Beansprout"
+      "ticker": "VOO",
+      "title": "VOO Jan 2027 515.000 put (VOO270129P00515000) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nNEtwLXlmTGx0VVJJSE90c0ZKbDVLdXZjbmFzY3BwSFREZ19KQmpoN2VFa3RIUkhPRnZuWks4blF4eGltU2NxeUt2WlduXzdRekJGazFHbGlCSGVzQ3AxNHROZFM?oc=5",
+      "published": "Wed, 23 Dec 2026 03:11:25 GMT",
+      "source": "Yahoo Finance Singapore"
+    },
+    {
+      "ticker": "VOO",
+      "title": "VOO Dec 2026 622.500 put (VOO261224P00622500) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oc2dFOUg1VmRwcjdZQzJhZlBfSEhDWnJocTBxYlRwRnBJb2hwV0lWUV9Fc05ZUGE5OFJOdUlPaC11OExhWWxqbmt0OEpFbTlXdXBMUlFYM1l2MldYOHpWd2dpaHg?oc=5",
+      "published": "Wed, 23 Dec 2026 01:44:26 GMT",
+      "source": "Yahoo Finance Singapore"
+    },
+    {
+      "ticker": "VOO",
+      "title": "VOO vs. VTI: Same 0.03% Fee, but Whole-Market Fund Wins on Structure for 2027 Beginners - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iQ0ZLRURjTldBbEJqeko1NlBrX29kdFZnMnB1OGQzWGdUb1liVEdoWlhTSGNVUTlaalppdXExazRZZlBZSWlRRWluM1EybmxVVnROaXdZZVlSTjNIXzJwMVBaOVFVb3N6VzVySFN6bUxFSXRkTmc?oc=5",
+      "published": "Tue, 22 Dec 2026 13:35:00 GMT",
+      "source": "BigGo Finance"
+    },
+    {
+      "ticker": "VOO",
+      "title": "The Best ETF for a First-Time Investor: VOO and VTI Both Charge 0.03%, but One Is the Better Buy for 2027 - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdFU0WmJ5ZTNaNWFDNnExQ3ZqME5HQTdLWTIwQ1YzeThTWkF6bWNzOUU5NzZEaU5rdjVrTk44dlJYVXhEOUlhS1FCRlVHVkdXYlVvZ1BlRG9VeG1sNFpfY3dEUjlzUk5KQVdwVEprQUhhdHRmbXM5T0pqYWxpWjNoVnNNdGNPY1hEbzd3Qzc3aU9KTTJXMnRoVEU3NVFPZ3g1Y0E3SVVrMnM0SXpVNDRramJzVGNTOFBuME9qcFBXY3pwcmZpbm9USnhLbVUySC1rVjRTMDl6Mmp0VVRrbW9sNFB2STg?oc=5",
+      "published": "Tue, 22 Dec 2026 13:03:00 GMT",
+      "source": "24/7 Wall St."
     },
     {
       "ticker": "VOO",
@@ -66,10 +94,10 @@
     },
     {
       "ticker": "VOO",
-      "title": "VOO Dec 2026 627.500 put (VOO261224P00627500) interactive stock chart - Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6YVp5bXd1cVloc2FHNERob2xUR3pOenlZR0VFMk9EbXpYT2YxaEYyMkVnVFZyQzBzemQtRDZ3SWtCbmdYQXJDMWt2YlZ1YWg3MHhQakU2MHdtY1Z4QjExZFVRdWhpajZKR0tGSQ?oc=5",
-      "published": "Mon, 21 Dec 2026 23:15:51 GMT",
-      "source": "Yahoo Finance Australia"
+      "title": "Is VOO Still the Best S&P 500 ETF? A Breakdown of the Top ETFs Heading Into 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1A3VFpPU0pQajlzcFFTUFFZX3JyNkJPM1FfQnFPOUQ1MU45N3dXczltODRYcGRxQ3prN1ZVeS1yQk8tN1pZQUpUX3EwNF96dXNUaFFJaWNNcEdNbzNOWlJaYmRMbWdWWmJUMFVqdHpEYmpGYkNFdEdjdV9ocmR4QmxhWmNScHIzYzBVTzh4MmVJOGM?oc=5",
+      "published": "Fri, 18 Dec 2026 04:20:00 GMT",
+      "source": "Nasdaq"
     },
     {
       "ticker": "VOO",
@@ -80,38 +108,24 @@
     },
     {
       "ticker": "VOO",
-      "title": "VOO Jan 2027 660.000 put (VOO270129P00660000) stock price, news, quote and history - Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rNHQ4eGVQZTI4WHNEMmtvWEtrMDJnUTlkVU1yNXZVaWJ2N01nUnNiSC10M1RlSUNZVWZuenVlclMzUzBfT1VVRGQxOVdTUjE2S2RhcXd1MXB1Z00yRkgzLVZhTGs?oc=5",
-      "published": "Mon, 21 Dec 2026 21:42:28 GMT",
-      "source": "Yahoo Finance Australia"
+      "title": "Vanguard’s overlooked ETF races ahead of VOO but hides a risk - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHcTQweXVGSndoVWNtNjd0ZzJYcXRlaXBtLTVoODRhZTg0UWlqekJiMTZvUjRIdUxMdC1SVGFEUkh6ZTloaUJrMTBwbjB6Wm9uTzZMa1ppLXZJMk55bTJDWFc3SWhTdnJBU2FVbGREeWQ?oc=5",
+      "published": "Tue, 22 Dec 2026 22:37:00 GMT",
+      "source": "TheStreet"
     },
     {
-      "ticker": "VOO",
-      "title": "Nvidia Through VOO: About $108,000 Per $2 Million - Trefis",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWk5DVS1COGtTdUljemJyM2E2UkxhYW9ENmwzeUM2MEtFMldVTkIxMmRtNkNJUmsxWFVqTUd1dWZUOEplWkIxVERSU3lOYk83R0lzQWxGTlZlZDdhNVFEWkd6TVl0VHhIaUtlaFNaZnBiY3o4ZGdiY2xfb214OHVVWDZWZ2dMcUVDRVdIY2VFZF9QNTl4d2VvMW9feWxJaDVaTS1OVkhLdFJCRHpsVFVndFEyTnlyQV84Z1hIeG53?oc=5",
-      "published": "Tue, 22 Dec 2026 06:07:28 GMT",
-      "source": "Trefis"
+      "ticker": "QQQ",
+      "title": "QQQ Feb 2027 691.000 put (QQQ270226P00691000) stock historical prices and data - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4U2FkRDFLZ3I1ZFczNUxuT21sSExueEREd211YkQ1N2FKN3RhNG9XQmd3TXAwSVVwaEN2UGkxdnpSTkE3ZGRrOVR2WDN6UTk1ZkJDUUFlaXREd3d4U0F1cEE3a2JubkphdHRWWm0xbw?oc=5",
+      "published": "Tue, 22 Dec 2026 04:21:54 GMT",
+      "source": "Yahoo Finance Singapore"
     },
     {
-      "ticker": "VOO",
-      "title": "VOO 261218 750.00C (VOO261218C750000) Stock Options Chain | Quotes & News - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPTkpia1RqcFk3LU5UZnpLOWZZNkdvX2FncFVQbFkxRzFLZkZNVnNkZDhZMkRCSWV1LWR6WnBVNU5nc1hpcEpMXzUtTTFDZDg0SGZtNG9sU0pRbmNmNUVUMDgwZ0lyamhBVUdva1RSbFJjUXJlamNMUlhheTZ2dXdXbFFMLXVjWnlNVzVTSzBfYmZIaV96SjdwLXA4elFsYlJaU1h3cGxUVlZuT29BemlrUEJaWC1PVm55Q205NEFnOG12bzJiRkgtOE9Jb2p2NEN1amlfQkRTMHFqaTNNaEdmbFVjWk9pV1Y3OW1TNXFUTmJodHA1U050ZnZZLUZBSEFlNFA5TGF2b0hNLWp2MjgxVGEzNUNHWGtza20xLWJFSWpOYndiQmVDZ0hoamRtbFFPZ3E0Z3h0SFNkeC14OGhJQ3lxNXZpeHlrUmozY095WEpFcm52UFkyakVtNzhMem1yZU9zQ2VKZDR6bWl1M05UMXdPX1NWcmUyNi14WUdyVWt3RTgySW1NeEo0NmJOZWhjNmpXZHktWWdjS3dtZm5oZzFiamF0QkVYSzlPV25iM2hxRDNSUVN3UUd5Smk?oc=5",
-      "published": "Fri, 18 Dec 2026 15:55:00 GMT",
-      "source": "Moomoo"
-    },
-    {
-      "ticker": "VOO",
-      "title": "VOO Jan 2027 595.000 put (VOO270122P00595000) stock historical prices and data - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UTGp4OUxNWUdiSkZsS3IySjBZQWoxUklZMXdHUVozb3UxSGM5ZWxqMEdkdHpGcjRKdFMzb0xTdzljN0hyY3Z6aXN4V2xCS1NnMmZuY1YzS1p4Wml5QVhMbGlsVVpyXzUxSHM2VVBnRQ?oc=5",
-      "published": "Mon, 21 Dec 2026 16:34:23 GMT",
-      "source": "Yahoo Finance UK"
-    },
-    {
-      "ticker": "VOO",
-      "title": "VOO Dec 2026 590.000 call (VOO261224C00590000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yUjg5Tld4NXR3NlFjVXh6SGo1TnA5aEFKd3JEYzJyekg0RzFnOTRMOTBlR1V3VXAyMnUyQWM3U3EtZEZwRWhuQmdxYWltNDFXalREd3M3TjJYYTJ1MTFfbDRGbEtZT0ZjTy13ZVBZOA?oc=5",
-      "published": "Mon, 21 Dec 2026 21:48:37 GMT",
-      "source": "Yahoo! Finance Canada"
+      "ticker": "QQQ",
+      "title": "QQQ Dec 2026 658.000 call (QQQ261217C00658000) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zRTRvQmpYTVZMV0tvRFhVci01WGx5Zm51eUxJak5RaHBXdEd2eTJfcnhNSzhCaFN3MVBfSWw2ck5jd3llQ1ExTW5MdGQ0YUpFLTFpRXRIdXhPU3Z6OTZSSVhnbm0?oc=5",
+      "published": "Sun, 20 Dec 2026 21:02:22 GMT",
+      "source": "Yahoo Finance Singapore"
     },
     {
       "ticker": "QQQ",
@@ -122,23 +136,16 @@
     },
     {
       "ticker": "QQQ",
-      "title": "Monthly Performance Review QQQ - Invesco",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UNnZVQ0VDU19qVEtmUkVGdnVRbVhLYlRGOGVPYm13d01fbE41WUltVDk1WTc3TW5DT1o5U2FkTUVXOG9oRzNYeS1CRFNacVNUVmpQQjNsNXNoeFhTSldNUC04cXBVZVBsZkktM2YwNA?oc=5",
-      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "source": "Invesco"
+      "title": "QQQ Dec 2026 641.000 call (QQQ261223C00641000) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSWJBWkZhUXRSVzBsdE1OTlJUMjQzODZsTWlkZXNIQjRrend2eW5XazZmWmVrend4aWRGMGpaWVNJZ2R4TGNpRFdtZXMxVGRHN2dCTFhRQU1ERGR5TzdwNXo0NXg?oc=5",
+      "published": "Sun, 20 Dec 2026 14:25:02 GMT",
+      "source": "Yahoo Finance Singapore"
     },
     {
       "ticker": "QQQ",
       "title": "QQQ Dec 2026 641.000 call (QQQ261229C00641000) stock price, news, quote and history - Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GMkhzUGsyR05UaGlTdTduRkNVanRmTExiaG5pdkdaeElNSXg0ODNRRTVURXM1ckxoUmxuT0JCR2oySnVCTlNWQ2JzOUM4NktRNWtDeGtQX243MWdWWlp2SS1ZZXQ?oc=5",
       "published": "Sun, 20 Dec 2026 12:30:38 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "QQQ",
-      "title": "QQQ Dec 2026 641.000 call (QQQ261223C00641000) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSWJBWkZhUXRSVzBsdE1OTlJUMjQzODZsTWlkZXNIQjRrend2eW5XazZmWmVrend4aWRGMGpaWVNJZ2R4TGNpRFdtZXMxVGRHN2dCTFhRQU1ERGR5TzdwNXo0NXg?oc=5",
-      "published": "Sun, 20 Dec 2026 14:25:02 GMT",
       "source": "Yahoo Finance Singapore"
     },
     {
@@ -160,181 +167,6 @@
       "title": "QQQ Dec 2026 681.000 call (QQQ261223C00681000) stock price, news, quote and history - Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zb2h6OU85Tlk5MEY5dWl3ejNOakplWTJCQmY3bVFxSDR0SzMxTTIzSjFyMmQ1amt2aTRzUHhhbnZRa0ZLR2RtcVU0MVdMTkxtM0NySXZaNFZnQkdxalF4VjJEcDg?oc=5",
       "published": "Sun, 20 Dec 2026 13:07:54 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "QQQ",
-      "title": "QQQ Dec 2026 623.000 call (QQQ261223C00623000) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pRzZuS3lNTExrbkU3Q0VJWmhpT0ZpZ1NFeEpmbkJKTUczNGJKaTFybzVsWGMwNUpURWZuaW16UEZ4bE1SZmZNQU5ic1pRQjFoOW1acGJVMXB4VWowZ1ltMmV3Mmk?oc=5",
-      "published": "Sun, 20 Dec 2026 12:35:07 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "SMH",
-      "title": "SMH Dec 2026 477.500 call (SMH261221C00477500) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQTVpoT0diR3VOSlZ3Xy1HTDMxSDRQUXFOYnppdFBLZDZFVkFWcFRvSVlva3dtUzVZaU16NmJzM1F1dV9IXzlCbUYxY1NMdGppMW5vQkF4Zjk4OHRDRTRKXy1DZFpaOENWbHRWMA?oc=5",
-      "published": "Mon, 21 Dec 2026 03:45:36 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "SMH",
-      "title": "2026 Semiconductor Stock Sell-off: The Long-Term Outlook - VanEck",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZWpkNVdWSGRsYU5qbDdLOVFRajROYlRhUmpFUnh3bHVhU3pJWHdRQy1IbG9sejhaWEZicmF2YjhuYWdaVFlzUnhzSzZNTlY5TnpDSTZyakYxTkIzRXFITGpsczBVRmQ3RWZxem5oNHJENjNrOEc0SXdrbGg4X0Q3RFJJQ2NOYTFoUGZEZ2QyZUViY3NadkVrUjhfM190cDgwUE5IbzZWc01mYnV1d3c?oc=5",
-      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
-      "source": "VanEck"
-    },
-    {
-      "ticker": "SMH",
-      "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeW1IdGpkbkVHTVVXb29keVgyWjdNVG5SNlVpeHFFa2NTME5yekNmYWdaYk5zZWpyOE9rczBqdG03M0M1dXhWT2NQZnBqWWRoWWc0X0VfdUZXcUJJSTZrdGZXdlN0ZFhwZm82cU1uaTZObFllYWF6S2N6WFoxQXdxRlF0MjlTeGI3NGlOVmE3d1JHWTgtVzV1Z295cGs?oc=5",
-      "published": "Mon, 21 Dec 2026 17:27:00 GMT",
-      "source": "Nasdaq"
-    },
-    {
-      "ticker": "SMH",
-      "title": "SMH Dec 2026 447.500 put (SMH261231P00447500) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Fek1VVGRLUmxtWllWeG1ST2VNMXl1LS0zVGc2Z2djbjdNRlVvYW5RX3czRzJFWnhjMlREcmdGN1JCRFljNEo3c3l6eWdMTmFSUG42U3RrY3o0dzJmcTB3amZ1bXJwLUhaeHppbg?oc=5",
-      "published": "Sun, 20 Dec 2026 20:35:40 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "SMH",
-      "title": "SMH Dec 2026 472.500 put (SMH261231P00472500) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95Sl9BLWpiMlA2dkR3dGVMcTVlZzViS01HM0JIa25tYXJmLTZtX2hWaFcxZW53RkR5VnBPRlpheXF5RTJwb0VhbzVLVkdGZFJKazZWLTk0dENWNVR5WEtJN3Q0LUVTeVdKUkNGRA?oc=5",
-      "published": "Sun, 20 Dec 2026 19:36:09 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "SMH",
-      "title": "SMH Dec 2026 367.500 put (SMH261221P00367500) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ma1Q0UjR3X3NoXzdObkxKSjRxamhsclE3eFdHSEdUUUFjajNTOVJpWVV0LXNlQlZ6cEkzUG40VVFLaWVpNlZMVWI0bTg2dS1RRDY1anJiZlo5cFFMRFpsb09qS1NIUFhJTTlYSQ?oc=5",
-      "published": "Sun, 20 Dec 2026 04:04:42 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "SMH",
-      "title": "SMH Dec 2026 442.500 call (SMH261231C00442500) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1maDhhM2hKYzZQZ3hDT3dBX0hQeXR6VHplcDRqUzdLaFhWSzNwczBtUTFTUFd3WUFMOUN2My1oQ3FkZGhVdkVPWnBUeFRhQWRVQTBQcThmMVBZc1VXRXJqenoyMUI0N0NEN3NNSw?oc=5",
-      "published": "Sun, 20 Dec 2026 05:41:54 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "SMH",
-      "title": "SMH Jan 2027 460.000 call (SMH270129C00460000) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12VXRiYVo2Sl9Jcjg1SWlSOHhPYnJ1Q1FLYU15U3J6eFV6dmZqbUNORFhmR0dQVjlydHpQS1RyNGVfazdZYW5RcTZsblRKdWk4TXdEQmdqaUJFM01pb1RHNFo3S3I?oc=5",
-      "published": "Fri, 18 Dec 2026 10:00:07 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
-      "published": "Mon, 21 Dec 2026 10:45:54 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUlQWFZxRWh6TGJmdGZqU3ZmczJTOGoyRS1HNnlzMDRPVUloaHFwLTlkanZ6dGVYWTQ5WWc0RGN6MGlNY1pRbG1aYXNISW5NekVOTDFGZ3FhbnlwOVFrN2hLTWljY2FRMlA1eV8xZEdqN0JtbUdpazNaY1VrN0g2aDJZTGl0aGw1bXFYdlZtSVZlbFVneG41VkdR?oc=5",
-      "published": "Tue, 22 Dec 2026 06:15:00 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WnM1YS1uZzFGR04zZFNEdzlCWnVWMVcxZVlFNjlWSW0xOVFWcEJodmhPem1OUVUtOEtjYnM1bVNRWTIwem5HUlJQYU0tT25QOXEyY21uYlZ1MkE3Z1hOY1dwTHp5bkl6REdfeWFidU9NWkxMUXY0NzBzM25tM3M?oc=5",
-      "published": "Mon, 21 Dec 2026 05:34:52 GMT",
-      "source": "Reuters"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2k2d2M1YnM2bVdOSk5XaW1KS1pESHZLb2hSNlVOWm45cWhpOWM0d1NnYlNoWTlObU90SVFjclR6SkdFWUZqbGt6aUlkVGZCaFltZFV4Q3dJX3M5c2FUOEhQY1BXM0hmcTd5eG5fNHlaNXVCaXhMczhubFFMNXN0ajhTekdrS1A5U2x0UUFOelRPUkFiRGs2Z3Jn?oc=5",
-      "published": "Tue, 22 Dec 2026 00:50:00 GMT",
-      "source": "Nasdaq"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Wells Fargo resets Nvidia stock price target - TheStreet",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnNoQ1dYeFA4bzRuVkFoMTdtb0l3eTJJSVJQSzV3R0VxVzNzTmhkNi03VE41WFJLLVplWi1UbHpNTFZLYkxSZFlPeTFhd28wdThpTWdtZTFSTUtoczFyY2s3Nk5UTzlUNDlxeVYyUGEyOUVVaW41U1ExRUktbDFfTnJfV2VsbEFGbnpiVDg4TFc?oc=5",
-      "published": "Sat, 19 Dec 2026 23:47:00 GMT",
-      "source": "TheStreet"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0JWdDhPN0ZzZi03bFRzcE1GdmZrMGNNakJYN0lGWFh5V2dBOGtNUzREVGJnOXpfVVFzeE02QnAxdEZxV2o4aml6a2xrRVN4bTJGakFCdllVUXNMdEZUSDBERFhKWWQ4Z2pKeEkxWGJKLXlaN1NOdDAzajlVTTRQVi13RGhZbVNCVF9VaDQzbF9aY0VEbEU2dHpraU9ZUXZOR2o4am13VzQwNXplYmpBVGU1YV83ck5NdkFvX1F6ckUzWlU2d2pwMno3VEYwTFh1R2xHcTlfendHODFrQzJUS1NKeHhpZ2NCTzVZVC1saXE2VEhZTk1ONTl3?oc=5",
-      "published": "Mon, 21 Dec 2026 13:30:11 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "NVDA Stock Alert: How to Play Nvidia as New York AG Launches an Investigation - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUFJ6akFHeWtrUnlQazNTazd4b3NfMkZENGUxUmxaWm5neUdNYmZsMmZhb1FHek1kLXJzMVVkWURBN1BlOGxsMnc1dV9fLTMwTGJBNTYxYUZITEZLVHROVWxBYWJjUDNodWFlVDd1N1JyUFdGd0oyUXlRcnBvX0RBbERiTWc1cTdES2IzVGtNeDRMR0Zxcmg2SA?oc=5",
-      "published": "Mon, 21 Dec 2026 16:38:05 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "NVDA Dec 2026 122.000 call (NVDA261223C00122000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxV3o1X21pZmF0ZTltVXY5czRrZ3hrX19XTTltTTliS2hTX2NiVmdiYVFCN2pJMzVyOU1Mbi1PY0xhbE1kSjF4ejRDWHVWS3Q0NlpMWXR1OWpUcTNicnNNQnBhVnowUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 00:48:46 GMT",
-      "source": "Yahoo! Finance Canada"
-    },
-    {
-      "ticker": "TSM",
-      "title": "TSM Dec 2026 285.000 call (TSM261231C00285000) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQTW1icExnS0FwNWV2WHQxamwxSzAwZnFwcDRYQTZqcXNwLVFQaDNLdTRlaGNRLVdzT19iX3NnenpDemdnYzJSRnRXR0haaTBvVnpfVUJ1UEpBVEdXUjlpUlFjV1A?oc=5",
-      "published": "Sun, 20 Dec 2026 03:09:07 GMT",
-      "source": "Yahoo Finance Singapore"
-    },
-    {
-      "ticker": "TSM",
-      "title": "TSMC (TSM) Stock Forecast: June Revenue Up 68%, Q2 Earnings Tomorrow; Is $438 the Next Stop? - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1JnUDhUX2U1ZXlyTk1ZZlJZQUlCanB0VnhQVTE2RktleVdTd2Z5a2JxS25KZGJuYTIzc1duU2lvVkZXMU16WlVSRzB3a2tkQW11czBQUF80VFdJX1pQM2tBelY1akNLaEZlbXF3QVJ5eVNKNGM2TWh1S3ByREV5TDBmUmRTT05kSDNxMXhaZVhDSEhOYXc4WjRJVm9CN0xaLTVQbW1RLWR5WXhzb1RhZ0dFRFdCM3ltVmx3dy1VQ3JqSFlnMjU0ejFGN2V1cWNa?oc=5",
-      "published": "Mon, 21 Dec 2026 10:18:04 GMT",
-      "source": "TradingKey"
-    },
-    {
-      "ticker": "TSM",
-      "title": "Can TSM's Texas Investment Boost Its Global Chip Industry Position? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2VoWGwyai1SODNhMThDR3dhNDN2Y3FHNGtZOUN0RkNGbW5sUnpzUWhhOVhacDNPREpMQlZCVGt2X0c4WDkzeXQzZmxFSjNObEZwX21sVWRQQjdObW5lS3J2MWFldlhTc1I2b3FBUDk2V016NE9pczNTUmpmLTVTNzY3eFZzdDlicG1aVTRhM1FnMU15cTdIanpiM1N6dzNfeHloaV83bU4zZ3dQRVFLbnBEai02cnU1M1R2cHFndw?oc=5",
-      "published": "Mon, 21 Dec 2026 14:16:00 GMT",
-      "source": "TradingView"
-    },
-    {
-      "ticker": "TSM",
-      "title": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5",
-      "published": "Fri, 18 Dec 2026 15:00:02 GMT",
-      "source": "The Motley Fool"
-    },
-    {
-      "ticker": "TSM",
-      "title": "Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5",
-      "published": "Thu, 17 Dec 2026 17:52:00 GMT",
-      "source": "24/7 Wall St."
-    },
-    {
-      "ticker": "TSM",
-      "title": "Biggest stock movers Thursday: TSM, LEN, and more - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qenVNOVNMNkVJbVA3RG83eTFhNjN1cUVVay1qQThHMnBWQVA2eS1sWTBJcU9iUmRqZkRwQ0lkcGt1dElPd2RYSVhIWlF3ZVVLMXNzRnZKT08xbHl3ajY3Qy1ud1EtOW11bE9JUGFCbXJCTGFzeEE?oc=5",
-      "published": "Thu, 17 Dec 2026 09:46:37 GMT",
-      "source": "Seeking Alpha"
-    },
-    {
-      "ticker": "TSM",
-      "title": "Taiwan Semiconductor (TSM) - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPUG50YW9QdGtqVkk3NGNYdnRvYzNVWU9sZTB3alpyWW5IY1FLVXQ2YndoTDJHRGxaR1l0aER1MkhXb3lPNGhvamlfQjQyRXFncHgxU3JXM29IS3BKZmkxalF6cncwQnVtbkw0ZmJ1UDNVeVRmQ2I5UWFjbExDeGNrWVBCcnFPRzdjckpQNzVfTVk4R0VKYzNVNWdueGJSRXBieEt2VzNvcHQ3VWEzNmtpQU1SbDNBRFNqbENqUzFDVFMtVEU1amhyM0RSZDRLS3FjdzNVNnVpcTB0RnBoT1FQOFFFSnktcHZlbEdqcFRoRUxOZGJwckJiR0MxTDBEd3hqOFhwUGJPay0xd0U0V0lGNUFPaXFxZw?oc=5",
-      "published": "Thu, 10 Dec 2026 19:40:00 GMT",
-      "source": "Moomoo"
-    },
-    {
-      "ticker": "TSM",
-      "title": "TSM Dec 2026 377.500 call (TSM261231C00377500) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51ZWUwMUd1cEx3czR5X2daeU8yUHpqTXVhM0Y0YjZnRGFrQllTdVNBRWl6RERyRHY2X01TbUVKSmttY0xKcmJXUXdwSjBfVzVyYk9aX0g1WElyUlhuR1ZUeXNpNXo?oc=5",
-      "published": "Fri, 18 Dec 2026 19:45:25 GMT",
       "source": "Yahoo Finance Singapore"
     }
   ]
